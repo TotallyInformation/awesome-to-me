@@ -42,6 +42,7 @@ These services may be useful for tracking down attackers, finding origins and pa
 has leaked onto the Internet.
 
 - [Pipl](https://pipl.com) - Useful site to track down people based on email names. Links to other sites for details, some of which are US only and/or paid services.
+- [UserSearch](https://usersearch.com/) - Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 
 ## Corrections and Contributions
 - Corrections are always gratefully received
